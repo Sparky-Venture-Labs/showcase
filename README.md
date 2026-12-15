@@ -34,3 +34,10 @@ product names belong to their manufacturers.
 Sparky Venture Labs · Orlando, FL · support@sparkyventurelabs.com · [sparkyventurelabs.com](https://sparkyventurelabs.com)
 
 Copyright Sparky Venture Labs. All rights reserved.
+
+## Work and docs
+
+- **Build and test:** There is nothing to build: it is Markdown.
+- **Open work:** the [issue list](https://github.com/Sparky-Venture-Labs/showcase/issues) and the [Dev Tooling board](https://github.com/orgs/Sparky-Venture-Labs/projects/9). Every open issue is on the board.
+- **Docs:** The docs are the write-ups listed above.
+- **Rules for anyone changing this repo:** [ENGINEERING.md](ENGINEERING.md), including how to keep GitHub in sync.
